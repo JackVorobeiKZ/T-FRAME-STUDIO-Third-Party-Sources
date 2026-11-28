@@ -1,0 +1,5 @@
+VCRUNTIME140.dll, VCRUNTIME140_1.dll, MSVCP140.dll, MSVCP140_1.dll, MSVCP140_2.dll
+
+Microsoft Visual C++ Runtime files are distributed unmodified, as delivered inside the official CPython and PySide6 packages, under the Distributable Code terms of the Microsoft Visual Studio license.
+https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution
+These files are not covered by the licenses of the other components and may not be relicensed. Microsoft keeps all rights not expressly granted.

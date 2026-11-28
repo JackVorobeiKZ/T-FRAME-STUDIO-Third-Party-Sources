@@ -1,0 +1,11 @@
+--- a/src/svg/qsvghandler.cpp
++++ b/src/svg/qsvghandler.cpp
+@@ -4091,7 +4091,7 @@
+ 
+             QSvgNode *link = m_doc->namedNode(useNode->linkId());
+             if (!link) {
+-                qCWarning(lcSvgHandler, "link #%s is undefined!", qPrintable(useNode->linkId()));
++                qCWarning(lcSvgHandler, "link #%s is undefined! [modified Qt SVG built from source]", qPrintable(useNode->linkId()));
+                 continue;
+             }
+ 
