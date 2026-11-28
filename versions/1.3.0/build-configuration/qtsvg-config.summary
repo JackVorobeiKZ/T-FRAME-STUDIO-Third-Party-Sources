@@ -1,0 +1,10 @@
+
+SBOM:
+  Generate SBOM .......................... yes
+  Generate SPDX v2.3 ..................... yes
+  Generate SPDX v2.3 JSON ................ yes (skipped if dependencies are missing)
+  Verify   SPDX v2.3 JSON ................ yes (skipped if dependencies are missing)
+  Generate CycloneDX v1.6 ................ no (skipped if dependencies are missing)
+  Verify   CycloneDX v1.6 ................ yes (skipped if dependencies are missing)
+  SBOM Python interpreter ................ Not found
+  Generate source SPDX SBOM .............. no

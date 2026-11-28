@@ -10,7 +10,8 @@ Material of published versions is kept and not removed.
 
 | Application version | Material | Source archives |
 |---|---|---|
-| 1.2.2-store (pre-release, not yet on sale) | [versions/1.2.2-store](versions/1.2.2-store) | [sources](versions/1.2.2-store/sources) |
+| 1.3.0 | [versions/1.3.0](versions/1.3.0) | [sources](versions/1.3.0/sources) |
+| 1.2.2-store (diagnostic pre-release, never sold) | [versions/1.2.2-store](versions/1.2.2-store) | [sources](versions/1.2.2-store/sources) |
 
 Questions: open an issue in this repository.
 

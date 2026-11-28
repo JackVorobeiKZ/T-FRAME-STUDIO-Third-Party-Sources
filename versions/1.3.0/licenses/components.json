@@ -1,0 +1,245 @@
+[
+ {
+  "name": "Qt (qtbase, qtsvg)",
+  "version": "6.12.0",
+  "license": "LGPL-3.0-only",
+  "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+  "notice": "Библиотеки подключены динамически и лежат отдельными файлами в папке _internal. Вы вправе изменять их, заменять совместимыми изменёнными версиями и выполнять обратную разработку программы для отладки таких изменений.",
+  "files": [
+   "LGPL-3.0-only.txt",
+   "GPL-3.0-only.txt"
+  ]
+ },
+ {
+  "name": "Сторонний код внутри Qt",
+  "version": "6.12.0",
+  "license": "разные разрешительные лицензии",
+  "copyright": "Авторские права принадлежат авторам, перечисленным ниже.",
+  "notice": "",
+  "files": [
+   "Qt-third-party.txt"
+  ]
+ },
+ {
+  "name": "PySide6 (Qt for Python)",
+  "version": "6.12.0",
+  "license": "LGPL-3.0-only",
+  "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+  "notice": "Библиотеки подключены динамически и лежат отдельными файлами в папке _internal. Вы вправе изменять их, заменять совместимыми изменёнными версиями и выполнять обратную разработку программы для отладки таких изменений.",
+  "files": [
+   "LGPL-3.0-only.txt",
+   "GPL-3.0-only.txt"
+  ]
+ },
+ {
+  "name": "Shiboken6",
+  "version": "6.12.0",
+  "license": "LGPL-3.0-only",
+  "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+  "notice": "Библиотеки подключены динамически и лежат отдельными файлами в папке _internal. Вы вправе изменять их, заменять совместимыми изменёнными версиями и выполнять обратную разработку программы для отладки таких изменений.",
+  "files": [
+   "LGPL-3.0-only.txt",
+   "GPL-3.0-only.txt"
+  ]
+ },
+ {
+  "name": "Python (CPython)",
+  "version": "3.14.10",
+  "license": "PSF-2.0",
+  "copyright": "Copyright (c) 2001 Python Software Foundation. All Rights Reserved.",
+  "notice": "",
+  "files": [
+   "PYTHON-LICENSE.txt"
+  ]
+ },
+ {
+  "name": "Код третьих сторон внутри Python",
+  "version": "3.14.10",
+  "license": "разные разрешительные лицензии",
+  "copyright": "libffi, zlib, libmpdec, mimalloc и другие; авторы указаны в тексте.",
+  "notice": "",
+  "files": [
+   "CPython-third-party.txt"
+  ]
+ },
+ {
+  "name": "Zstandard",
+  "version": "1.5.7",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright (c) Meta Platforms, Inc. and affiliates.",
+  "notice": "",
+  "files": [
+   "zstd.txt"
+  ]
+ },
+ {
+  "name": "bzip2",
+  "version": "1.0.8",
+  "license": "bzip2-1.0.6",
+  "copyright": "Copyright (C) 1996-2019 Julian R Seward.",
+  "notice": "",
+  "files": [
+   "bzip2.txt"
+  ]
+ },
+ {
+  "name": "Pillow",
+  "version": "13.0.0",
+  "license": "MIT-CMU",
+  "copyright": "Copyright © 1997-2011 Secret Labs AB, © 1995-2011 Fredrik Lundh, © 2010 Jeffrey A. Clark and contributors.",
+  "notice": "Сборка T-FRAME STUDIO: из официальных исходников, без JPEG 2000 (OpenJPEG) и AVIF.",
+  "files": [
+   "Pillow.txt"
+  ]
+ },
+ {
+  "name": "FreeType",
+  "version": "2.14.3",
+  "license": "FTL",
+  "copyright": "Portions of this software are copyright (C) The FreeType Project (www.freetype.org).",
+  "notice": "",
+  "files": [
+   "freetype.txt"
+  ]
+ },
+ {
+  "name": "HarfBuzz",
+  "version": "14.5.0",
+  "license": "MIT (Old MIT)",
+  "copyright": "Copyright (C) HarfBuzz authors.",
+  "notice": "",
+  "files": [
+   "harfbuzz.txt"
+  ]
+ },
+ {
+  "name": "libjpeg-turbo",
+  "version": "3.2.0",
+  "license": "IJG, BSD-3-Clause, Zlib",
+  "copyright": "This software is based in part on the work of the Independent JPEG Group.",
+  "notice": "",
+  "files": [
+   "libjpeg.txt"
+  ]
+ },
+ {
+  "name": "libpng",
+  "version": "1.6.58",
+  "license": "libpng-2.0",
+  "copyright": "Copyright (C) the PNG Reference Library authors.",
+  "notice": "",
+  "files": [
+   "libpng.txt"
+  ]
+ },
+ {
+  "name": "libtiff",
+  "version": "4.7.2",
+  "license": "libtiff",
+  "copyright": "Copyright (C) Sam Leffler, Silicon Graphics, Inc.",
+  "notice": "",
+  "files": [
+   "tiff.txt"
+  ]
+ },
+ {
+  "name": "libwebp",
+  "version": "1.6.0",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright (C) Google Inc.",
+  "notice": "",
+  "files": [
+   "libwebp.txt"
+  ]
+ },
+ {
+  "name": "Little CMS 2",
+  "version": "2.19.1",
+  "license": "MIT",
+  "copyright": "Copyright (C) Marti Maria Saguer.",
+  "notice": "",
+  "files": [
+   "lcms2.txt"
+  ]
+ },
+ {
+  "name": "zlib-ng",
+  "version": "2.3.3",
+  "license": "Zlib",
+  "copyright": "Copyright (C) zlib-ng authors.",
+  "notice": "",
+  "files": [
+   "zlib-ng.txt"
+  ]
+ },
+ {
+  "name": "XZ Utils (liblzma)",
+  "version": "5.8.4",
+  "license": "0BSD / public domain",
+  "copyright": "Copyright (C) Lasse Collin and others.",
+  "notice": "",
+  "files": [
+   "xz.txt"
+  ]
+ },
+ {
+  "name": "Brotli",
+  "version": "1.2.0",
+  "license": "MIT",
+  "copyright": "Copyright (C) the Brotli Authors.",
+  "notice": "",
+  "files": [
+   "brotli.txt"
+  ]
+ },
+ {
+  "name": "Raqm и FriBiDi-shim",
+  "version": "0.11.0",
+  "license": "MIT, MIT-CMU",
+  "copyright": "Copyright (C) the Raqm authors; Pillow authors.",
+  "notice": "Сама библиотека FriBiDi в пакет не входит.",
+  "files": [
+   "raqm.txt"
+  ]
+ },
+ {
+  "name": "PyInstaller (загрузчик)",
+  "version": "6.22.3",
+  "license": "GPL-2.0-or-later с исключением для загрузчика",
+  "copyright": "Copyright (c) 2010-2026, PyInstaller Development Team.",
+  "notice": "",
+  "files": [
+   "PyInstaller.txt"
+  ]
+ },
+ {
+  "name": "Microsoft Visual C++ Runtime",
+  "version": "14.44.35211",
+  "license": "условия Microsoft для распространяемых файлов",
+  "copyright": "© Microsoft Corporation. All rights reserved.",
+  "notice": "",
+  "files": [
+   "MSVC-runtime.txt"
+  ]
+ },
+ {
+  "name": "Inter (шрифт интерфейса)",
+  "version": "variable",
+  "license": "SIL OFL 1.1",
+  "copyright": "Copyright 2016 The Inter Project Authors.",
+  "notice": "",
+  "files": [
+   "Inter.txt"
+  ]
+ },
+ {
+  "name": "Lucide (значки)",
+  "version": "164efba",
+  "license": "ISC; MIT (значки на основе Feather)",
+  "copyright": "Copyright (c) Lucide Contributors; Copyright (c) Cole Bemis (Feather).",
+  "notice": "",
+  "files": [
+   "Lucide.txt"
+  ]
+ }
+]
